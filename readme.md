@@ -221,3 +221,7 @@ A Low Code platform which supports full lifecycle API management, including crea
 
 - [Awesome Microsoft Power Platform](https://github.com/Power-Maverick/awesome-power-platform) - A collection of awesome things regarding the Power Platform ecosystem.
 - [Awesome No Code Low Code](https://github.com/valentin-vogel/awesome-nocode-lowcode) - A collection of awesome No Code and Low Code resources.
+
+### Business Tools
+
+- [Awesome AI Tools for Small Business](https://github.com/Duffey234/awesome-ai-tools-for-small-business) - Curated AI, no-code automation and website tools for small businesses.
